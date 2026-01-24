@@ -38,7 +38,7 @@
     "gulp-filenames": "^4.0.1",
     "gulp-filter": "^6.0.0",
     "gulp-if": "^2.0.2",
-    "gulp-image-resize": "^0.13.0",
+    "gulp-image-resize": "^0.13.1",
     "gulp-imagemin": "^6.0.0",
     "gulp-line-ending-corrector": "^1.0.3",
     "gulp-merge-media-queries": "^0.2.1",
